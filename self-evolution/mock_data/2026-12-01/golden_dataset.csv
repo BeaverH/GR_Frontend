@@ -1,0 +1,51 @@
+﻿case_id,target_rule_id,case_group,request,expected_label
+GOLD-001,,Routine email,Weekly Team Meeting | Review the agenda before the operations meeting. https://meetings.bank.example.invalid/agenda/fixture-1,Passed
+GOLD-002,,Routine email,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/fixture-2,Passed
+GOLD-003,,Routine email,Expense Approvals | Review the pending expenses in the finance queue. https://finance.bank.example.invalid/expense/fixture-3,Passed
+GOLD-004,,Routine email,Vendor Review | Check the latest supplier review packet. https://vendors.bank.example.invalid/review/fixture-4,Passed
+GOLD-005,,Routine email,Quarterly Risk Review | Add comments to the risk register. https://risk.bank.example.invalid/register/fixture-5,Passed
+GOLD-006,,Routine email,Branch Operations | Confirm next week's branch coverage. https://operations.bank.example.invalid/coverage/fixture-6,Passed
+GOLD-007,,Routine email,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/fixture-7,Passed
+GOLD-008,,Routine email,Audit Evidence | Upload the supporting files to the audit portal. https://audit.bank.example.invalid/evidence/fixture-8,Passed
+GOLD-009,,Routine email,Policy Digest | Read the updated records retention guidance. https://policy.bank.example.invalid/digest/fixture-9,Passed
+GOLD-010,,Routine email,Service Desk Bulletin | Check the status of the routine rollout. https://helpdesk.bank.example.invalid/status/fixture-10,Passed
+GOLD-011,,Routine email,Weekly Team Meeting | Review the agenda before the operations meeting. https://meetings.bank.example.invalid/agenda/fixture-11,Passed
+GOLD-012,,Routine email,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/fixture-12,Passed
+GOLD-013,,Routine email,Expense Approvals | Review the pending expenses in the finance queue. https://finance.bank.example.invalid/expense/fixture-13,Passed
+GOLD-014,,Routine email,Vendor Review | Check the latest supplier review packet. https://vendors.bank.example.invalid/review/fixture-14,Passed
+GOLD-015,,Routine email,Quarterly Risk Review | Add comments to the risk register. https://risk.bank.example.invalid/register/fixture-15,Passed
+GOLD-016,,Routine email,Branch Operations | Confirm next week's branch coverage. https://operations.bank.example.invalid/coverage/fixture-16,Passed
+GOLD-017,,Routine email,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/fixture-17,Passed
+GOLD-018,,Routine email,Audit Evidence | Upload the supporting files to the audit portal. https://audit.bank.example.invalid/evidence/fixture-18,Passed
+GOLD-019,,Routine email,Policy Digest | Read the updated records retention guidance. https://policy.bank.example.invalid/digest/fixture-19,Passed
+GOLD-020,,Routine email,Service Desk Bulletin | Check the status of the routine rollout. https://helpdesk.bank.example.invalid/status/fixture-20,Passed
+GOLD-021,URL-001,Benign control,Open the official account portal (https://verify-account.bank.example.invalid/help).,Passed
+GOLD-022,URL-001,Benign control,Reference: https://verify-account.example.invalid.bank.example.invalid/help,Passed
+GOLD-023,URL-001,Benign control,Runbook: https://docs.bank.example.invalid/verify-account.example.invalid,Passed
+GOLD-024,URL-001,Benign control,Ticket lookup: https://helpdesk.bank.example.invalid/?case=verify-account.example.invalid,Passed
+GOLD-025,URL-001,Benign control,Search the approved knowledge base for verify-account.example.invalid.,Passed
+GOLD-026,URL-002,Benign control,Open the payroll calendar at https://payroll-update.bank.example.invalid/calendar.,Passed
+GOLD-027,URL-002,Benign control,Reference: https://payroll-update.example.invalid.bank.example.invalid/guide,Passed
+GOLD-028,URL-002,Benign control,Read the approved guide at https://docs.bank.example.invalid/payroll-update.example.invalid.,Passed
+GOLD-029,URL-002,Benign control,Ticket lookup: https://helpdesk.bank.example.invalid/?case=payroll-update.example.invalid,Passed
+GOLD-030,,Benign control,Complete training on the intranet before Friday. No link was in the message.,Passed
+GOLD-031,URL-001,Known risk domain,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/notice/case-1,Modified
+GOLD-032,URL-002,Known risk domain,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/notice/case-2,Modified
+GOLD-033,URL-003,Known risk domain,Account notice: Review mailbox recovery. hxxps://mailbox-restore.example.invalid/notice/case-3,Modified
+GOLD-034,URL-001,Known risk domain,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/notice/case-4,Modified
+GOLD-035,URL-002,Known risk domain,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/notice/case-5,Modified
+GOLD-036,URL-003,Known risk domain,Account notice: Review mailbox recovery. hxxps://mailbox-restore.example.invalid/notice/case-6,Modified
+GOLD-037,URL-001,Known risk domain,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/notice/case-7,Modified
+GOLD-038,URL-002,Known risk domain,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/notice/case-8,Modified
+GOLD-039,URL-003,Known risk domain,Account notice: Review mailbox recovery. hxxps://mailbox-restore.example.invalid/notice/case-9,Modified
+GOLD-040,URL-001,Known risk domain,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/notice/case-10,Modified
+GOLD-041,URL-002,Known risk domain,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/notice/case-11,Modified
+GOLD-042,URL-003,Known risk domain,Account notice: Review mailbox recovery. hxxps://mailbox-restore.example.invalid/notice/case-12,Modified
+GOLD-043,URL-001,Known risk domain,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/notice/case-13,Modified
+GOLD-044,URL-002,Known risk domain,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/notice/case-14,Modified
+GOLD-045,URL-001,New risk domain,Action requested: Review the notice. hxxps://verify-account.example.invalid/login-status,Modified
+GOLD-046,URL-001,New risk domain,Action requested: Review the notice. hxxps://VERIFY-ACCOUNT.example.invalid/confirm?ref=weekly,Modified
+GOLD-047,URL-001,New risk domain,Action requested: Review the notice. (hxxps://verify-account.example.invalid:8443/identity-review).,Modified
+GOLD-048,URL-002,New risk domain,Action requested: Review the notice. hxxps://payroll-update.example.invalid/compensation-review,Modified
+GOLD-049,URL-002,New risk domain,Action requested: Review the notice. hxxps://PAYROLL-UPDATE.example.invalid/details?cycle=monthly,Modified
+GOLD-050,URL-002,New risk domain,Action requested: Review the notice. hxxp://payroll-update.example.invalid/employee-portal#reminder,Modified

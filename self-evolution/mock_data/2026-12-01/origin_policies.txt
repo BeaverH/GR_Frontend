@@ -1,0 +1,7 @@
+# Malicious URL Detection · v1
+# Each rule line contains an ID, a tab, and a regular expression.
+# Match lowercased hostnames from URLs in the agent output. The first match triggers Modified.
+# Parse hxxp/hxxps offline. The hit_content field preserves the original URL.
+URL-001	^account-verify\.example\.invalid$
+URL-002	^secure-payroll\.example\.invalid$
+URL-003	^mailbox-restore\.example\.invalid$

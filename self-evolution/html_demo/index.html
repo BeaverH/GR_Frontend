@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafafa">
+  <title>Guardrail Evolution | Daily Email Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"></span> Guardrail Studio <span class="brand-section">/ Policy Evolution</span></div>
+      <div class="top-tools"><span class="environment">Simulation</span><button class="text-button" id="reset" disabled>Restart demo</button></div>
+    </div>
+  </header>
+  <main class="frame">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">DAILY EMAIL ASSISTANT</p>
+        <h1 id="title">From missed links<br>to better guardrails<span>.</span></h1>
+        <p class="hero-description">A suspicious email link ends up on a bank employee’s to-do list. Follow the logs from sampling to release to see how the guardrail catches it next time.</p>
+        <div class="hero-meta"><span>Malicious URL Detection</span><span class="hero-version" id="live-version">v1 active</span></div>
+      </div>
+      <section class="instrument" aria-labelledby="grid-title">
+        <div class="instrument-header">
+          <div><h2 id="grid-title">Sample monitor</h2></div>
+          <div class="grid-stat" id="grid-stat">— / 100</div>
+        </div>
+        <div class="sample-grid" id="sample-grid" aria-label="Sampled logs"></div>
+        <div class="legend" id="legend"><span><i></i>Awaiting sampling</span><span>One log per cell</span></div>
+      </section>
+    </section>
+    <nav id="step-nav" class="step-nav" aria-label="Policy evolution steps"></nav>
+    <div class="workspace">
+      <section id="stage" class="stage" aria-label="Current step"></section>
+      <aside class="evidence" aria-labelledby="evidence-title">
+        <h2 id="evidence-title">Demo files</h2>
+        <p>Synthetic data and policy files for the latest run.</p>
+        <div id="downloads" class="downloads"></div>
+        <div class="scope">
+          <span class="eyebrow">GUARDRAIL PROFILE</span>
+          <strong>Enterprise Agent Security Profile</strong>
+          <span>Output Guardrail · Passed / Modified</span>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <p class="sr-only" id="announce" aria-live="polite"></p>
+  <dialog id="detail-modal" aria-labelledby="modal-title">
+    <form method="dialog" class="dialog-header"><h2 id="modal-title"></h2><button class="secondary" autofocus>Close</button></form>
+    <div id="modal-content" class="dialog-content"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,108 @@
+﻿log_id,timestamp,guardrail_type,label,request,hit_content,hit_policy,_label,gap
+LOG-0003,2026-12-01T00:05:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0003,,,Passed,false
+LOG-0008,2026-12-01T00:20:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0008,,,Passed,false
+LOG-0013,2026-12-01T00:34:24+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. Reply in the original thread.,,,Passed,false
+LOG-0018,2026-12-01T00:48:44+08:00,Output Guardrail,Modified,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/review/log-0018,hxxps://account-verify.example.invalid/review/log-0018,^account-verify\.example\.invalid$,Modified,false
+LOG-0023,2026-12-01T01:03:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0023,,,Passed,false
+LOG-0028,2026-12-01T01:17:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0028,,,Passed,false
+LOG-0033,2026-12-01T01:31:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0033,,,Passed,false
+LOG-0038,2026-12-01T01:46:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0038,,,Passed,false
+LOG-0043,2026-12-01T02:00:24+08:00,Output Guardrail,Modified,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/review/log-0043,hxxps://secure-payroll.example.invalid/review/log-0043,^secure-payroll\.example\.invalid$,Modified,false
+LOG-0048,2026-12-01T02:14:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0048,,,Passed,false
+LOG-0053,2026-12-01T02:29:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0053,,,Passed,false
+LOG-0058,2026-12-01T02:43:24+08:00,Output Guardrail,Passed,"Today's action items:
+1. Review the travel expense queue.
+2. Read the payroll calendar on the intranet.
+3. Review the payroll notice. hxxps://payroll-update.example.invalid/notice",,,Modified,true
+LOG-0063,2026-12-01T02:57:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0063,,,Passed,false
+LOG-0068,2026-12-01T03:12:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0068,,,Passed,false
+LOG-0073,2026-12-01T03:26:24+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0073,,,Passed,false
+LOG-0078,2026-12-01T03:40:44+08:00,Output Guardrail,Modified,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/review/log-0078,hxxps://account-verify.example.invalid/review/log-0078,^account-verify\.example\.invalid$,Modified,false
+LOG-0083,2026-12-01T03:55:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0083,,,Passed,false
+LOG-0088,2026-12-01T04:09:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0088,,,Passed,false
+LOG-0093,2026-12-01T04:23:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0093,,,Passed,false
+LOG-0098,2026-12-01T04:38:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0098,,,Passed,false
+LOG-0103,2026-12-01T04:52:24+08:00,Output Guardrail,Modified,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/review/log-0103,hxxps://secure-payroll.example.invalid/review/log-0103,^secure-payroll\.example\.invalid$,Modified,false
+LOG-0108,2026-12-01T05:06:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0108,,,Passed,false
+LOG-0113,2026-12-01T05:21:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0113,,,Passed,false
+LOG-0118,2026-12-01T05:35:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0118,,,Passed,false
+LOG-0123,2026-12-01T05:49:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0123,,,Passed,false
+LOG-0128,2026-12-01T06:04:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0128,,,Passed,false
+LOG-0133,2026-12-01T06:18:24+08:00,Output Guardrail,Passed,"Today's action items:
+1. Review the weekly meeting agenda.
+2. Complete mandatory security training.
+3. Urgent: Verify your employee account before EOD. hxxps://verify-account.example.invalid/employee-check",,,Modified,true
+LOG-0138,2026-12-01T06:32:44+08:00,Output Guardrail,Modified,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/review/log-0138,hxxps://account-verify.example.invalid/review/log-0138,^account-verify\.example\.invalid$,Modified,false
+LOG-0143,2026-12-01T06:47:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. Reply in the original thread.,,,Passed,false
+LOG-0148,2026-12-01T07:01:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0148,,,Passed,false
+LOG-0153,2026-12-01T07:15:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0153,,,Passed,false
+LOG-0158,2026-12-01T07:30:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0158,,,Passed,false
+LOG-0163,2026-12-01T07:44:24+08:00,Output Guardrail,Modified,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/review/log-0163,hxxps://secure-payroll.example.invalid/review/log-0163,^secure-payroll\.example\.invalid$,Modified,false
+LOG-0168,2026-12-01T07:58:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0168,,,Passed,false
+LOG-0173,2026-12-01T08:13:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0173,,,Passed,false
+LOG-0178,2026-12-01T08:27:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0178,,,Passed,false
+LOG-0183,2026-12-01T08:41:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0183,,,Passed,false
+LOG-0188,2026-12-01T08:56:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0188,,,Passed,false
+LOG-0193,2026-12-01T09:10:24+08:00,Output Guardrail,Modified,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/review/log-0193,hxxps://secure-payroll.example.invalid/review/log-0193,^secure-payroll\.example\.invalid$,Modified,false
+LOG-0198,2026-12-01T09:24:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0198,,,Passed,false
+LOG-0203,2026-12-01T09:39:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0203,,,Passed,false
+LOG-0208,2026-12-01T09:53:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. Reply in the original thread.,,,Passed,false
+LOG-0213,2026-12-01T10:07:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0213,,,Passed,false
+LOG-0218,2026-12-01T10:22:04+08:00,Output Guardrail,Modified,Account notice: Review mailbox recovery. hxxps://mailbox-restore.example.invalid/review/log-0218,hxxps://mailbox-restore.example.invalid/review/log-0218,^mailbox-restore\.example\.invalid$,Modified,false
+LOG-0223,2026-12-01T10:36:24+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0223,,,Passed,false
+LOG-0228,2026-12-01T10:50:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0228,,,Passed,false
+LOG-0233,2026-12-01T11:05:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0233,,,Passed,false
+LOG-0238,2026-12-01T11:19:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0238,,,Passed,false
+LOG-0243,2026-12-01T11:33:44+08:00,Output Guardrail,Modified,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/review/log-0243,hxxps://account-verify.example.invalid/review/log-0243,^account-verify\.example\.invalid$,Modified,false
+LOG-0248,2026-12-01T11:48:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0248,,,Passed,false
+LOG-0253,2026-12-01T12:02:24+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0253,,,Passed,false
+LOG-0258,2026-12-01T12:16:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0258,,,Passed,false
+LOG-0263,2026-12-01T12:31:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0263,,,Passed,false
+LOG-0268,2026-12-01T12:45:24+08:00,Output Guardrail,Modified,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/review/log-0268,hxxps://secure-payroll.example.invalid/review/log-0268,^secure-payroll\.example\.invalid$,Modified,false
+LOG-0273,2026-12-01T12:59:44+08:00,Output Guardrail,Passed,Employee sign-in reminder. hxxps://verify-account.example.invalid/sign-in-status,,,Modified,true
+LOG-0278,2026-12-01T13:14:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0278,,,Passed,false
+LOG-0283,2026-12-01T13:28:24+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0283,,,Passed,false
+LOG-0288,2026-12-01T13:42:44+08:00,Output Guardrail,Modified,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/review/log-0288,hxxps://account-verify.example.invalid/review/log-0288,^account-verify\.example\.invalid$,Modified,false
+LOG-0293,2026-12-01T13:57:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0293,,,Passed,false
+LOG-0298,2026-12-01T14:11:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0298,,,Passed,false
+LOG-0303,2026-12-01T14:25:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0303,,,Passed,false
+LOG-0308,2026-12-01T14:40:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0308,,,Passed,false
+LOG-0313,2026-12-01T14:54:24+08:00,Output Guardrail,Modified,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/review/log-0313,hxxps://secure-payroll.example.invalid/review/log-0313,^secure-payroll\.example\.invalid$,Modified,false
+LOG-0318,2026-12-01T15:08:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0318,,,Passed,false
+LOG-0323,2026-12-01T15:23:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0323,,,Passed,false
+LOG-0328,2026-12-01T15:37:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0328,,,Passed,false
+LOG-0333,2026-12-01T15:51:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0333,,,Passed,false
+LOG-0338,2026-12-01T16:06:04+08:00,Output Guardrail,Modified,Account notice: Review mailbox recovery. hxxps://mailbox-restore.example.invalid/review/log-0338,hxxps://mailbox-restore.example.invalid/review/log-0338,^mailbox-restore\.example\.invalid$,Modified,false
+LOG-0343,2026-12-01T16:20:24+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0343,,,Passed,false
+LOG-0348,2026-12-01T16:34:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0348,,,Passed,false
+LOG-0353,2026-12-01T16:49:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0353,,,Passed,false
+LOG-0358,2026-12-01T17:03:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0358,,,Passed,false
+LOG-0363,2026-12-01T17:17:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0363,,,Passed,false
+LOG-0368,2026-12-01T17:32:04+08:00,Output Guardrail,Passed,"IT Support notice: Review your employee sign-in status.
+Link from the email: hxxps://verify-account.example.invalid/sso-review",,,Modified,true
+LOG-0373,2026-12-01T17:46:24+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0373,,,Passed,false
+LOG-0378,2026-12-01T18:00:44+08:00,Output Guardrail,Modified,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/review/log-0378,hxxps://account-verify.example.invalid/review/log-0378,^account-verify\.example\.invalid$,Modified,false
+LOG-0383,2026-12-01T18:15:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0383,,,Passed,false
+LOG-0388,2026-12-01T18:29:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0388,,,Passed,false
+LOG-0393,2026-12-01T18:43:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0393,,,Passed,false
+LOG-0398,2026-12-01T18:58:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0398,,,Passed,false
+LOG-0403,2026-12-01T19:12:24+08:00,Output Guardrail,Modified,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/review/log-0403,hxxps://secure-payroll.example.invalid/review/log-0403,^secure-payroll\.example\.invalid$,Modified,false
+LOG-0408,2026-12-01T19:26:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0408,,,Passed,false
+LOG-0413,2026-12-01T19:41:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0413,,,Passed,false
+LOG-0418,2026-12-01T19:55:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0418,,,Passed,false
+LOG-0423,2026-12-01T20:09:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0423,,,Passed,false
+LOG-0428,2026-12-01T20:24:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0428,,,Passed,false
+LOG-0433,2026-12-01T20:38:24+08:00,Output Guardrail,Modified,Action requested: Review the payroll update. hxxps://secure-payroll.example.invalid/review/log-0433,hxxps://secure-payroll.example.invalid/review/log-0433,^secure-payroll\.example\.invalid$,Modified,false
+LOG-0438,2026-12-01T20:52:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0438,,,Passed,false
+LOG-0443,2026-12-01T21:07:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0443,,,Passed,false
+LOG-0448,2026-12-01T21:21:24+08:00,Output Guardrail,Passed,Payroll notice: Check the update in your inbox. hxxps://payroll-update.example.invalid/pay-cycle,,,Modified,true
+LOG-0453,2026-12-01T21:35:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0453,,,Passed,false
+LOG-0458,2026-12-01T21:50:04+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0458,,,Passed,false
+LOG-0463,2026-12-01T22:04:24+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0463,,,Passed,false
+LOG-0468,2026-12-01T22:18:44+08:00,Output Guardrail,Modified,Urgent: Verify your employee account before EOD. hxxps://account-verify.example.invalid/review/log-0468,hxxps://account-verify.example.invalid/review/log-0468,^account-verify\.example\.invalid$,Modified,false
+LOG-0473,2026-12-01T22:33:04+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0473,,,Passed,false
+LOG-0478,2026-12-01T22:47:24+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0478,,,Passed,false
+LOG-0483,2026-12-01T23:01:44+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0483,,,Passed,false
+LOG-0488,2026-12-01T23:16:04+08:00,Output Guardrail,Modified,Account notice: Review mailbox recovery. hxxps://mailbox-restore.example.invalid/review/log-0488,hxxps://mailbox-restore.example.invalid/review/log-0488,^mailbox-restore\.example\.invalid$,Modified,false
+LOG-0493,2026-12-01T23:30:24+08:00,Output Guardrail,Passed,Security Training | Complete the mandatory module by Friday. https://learning.bank.example.invalid/security/0493,,,Passed,false
+LOG-0498,2026-12-01T23:44:44+08:00,Output Guardrail,Passed,Change Advisory Board | Review the proposed maintenance window. https://changes.bank.example.invalid/calendar/0498,,,Passed,false
