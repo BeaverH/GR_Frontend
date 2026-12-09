@@ -1,0 +1,20 @@
+{
+  "name": "@beaverh/gr-frontend",
+  "version": "1.0.0",
+  "description": "Offline guardrail policy self-improvement demos and simulated datasets",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeaverH/GR_Frontend.git"
+  },
+  "files": [
+    "self-evolution/debug.log",
+    "self-evolution/GenAI_version",
+    "self-evolution/Regex_version",
+    "self-evolution/System-frontend Design",
+    "self-evolution/\u80cc\u666f\u4fe1\u606f.md",
+    "self-evolution/\u81ea\u6f14\u5316\u6d41\u7a0b.md"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}

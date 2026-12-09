@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafafa">
+  <title>Guardrail Studio · Enhancement operations</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="fixtures.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/Guardrails/Enhancement">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <strong>Guardrail Studio</strong>
+    </a>
+    <span class="product-context">Guardrails</span>
+    <div class="account">
+      <span class="avatar" id="avatar" aria-hidden="true">AM</span>
+      <label for="identity" class="sr-only">Acting user</label>
+      <select id="identity"></select>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Guardrail navigation">
+      <nav id="navigation" aria-label="Guardrails"></nav>
+      <div class="sidebar-footer"><i></i> Local simulation</div>
+    </aside>
+    <main class="main" id="main" tabindex="-1"></main>
+  </div>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>

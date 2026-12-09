@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafafa">
+  <title>Daily Regex Policy Evolution</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"></span> Guardrail Studio <span class="brand-section">/ Self-improvement</span></div>
+      <div class="top-tools"><span class="environment">Simulation</span><button class="text-button" id="reset" disabled>Restart demo</button></div>
+    </div>
+  </header>
+  <main class="frame workspace">
+    <aside class="workflow-sidebar">
+      <button type="button" class="sidebar-toggle" id="sidebar-toggle" aria-controls="sidebar-content" aria-expanded="false">Workflow</button>
+      <div id="sidebar-content" class="sidebar-content">
+        <nav id="step-nav" class="step-nav" aria-label="Policy evolution steps"></nav>
+        <section class="instrument" aria-labelledby="grid-title">
+          <div class="instrument-header">
+            <h2 id="grid-title">Sample monitor</h2>
+            <div class="grid-stat" id="grid-stat">—</div>
+          </div>
+          <div class="sample-grid" id="sample-grid" aria-label="Sampled logs"></div>
+          <div class="legend" id="legend"></div>
+          <span class="monitor-status" id="live-version"></span>
+        </section>
+      </div>
+    </aside>
+    <div class="workspace-content">
+      <section id="stage" class="stage" tabindex="-1" aria-label="Current step"></section>
+      <details id="stage-history" class="record-details stage-history" hidden>
+        <summary>Sampling history</summary>
+        <div class="history-content"></div>
+      </details>
+    </div>
+  </main>
+  <p class="sr-only" id="announce" aria-live="polite"></p>
+  <dialog id="detail-modal" aria-labelledby="modal-title">
+    <form method="dialog" class="dialog-header"><h2 id="modal-title"></h2><button class="secondary" autofocus>Close</button></form>
+    <div id="modal-content" class="dialog-content"></div>
+  </dialog>
+</body>
+</html>

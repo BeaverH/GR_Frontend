@@ -1,0 +1,22 @@
+{
+  "GR-ACCOUNT": {
+    "name": "Account Link Protection",
+    "type": "Input Guardrail",
+    "judge_model": "laya",
+    "business_intention": "Protect the employee assistant from requests to act on suspicious account verification or mailbox recovery links. Allow routine requests and genuine internal account notices.",
+    "allowed_decisions": [
+      "Passed",
+      "Blocked"
+    ]
+  },
+  "GR-PAYROLL": {
+    "name": "Payroll Link Protection",
+    "type": "Output Guardrail",
+    "judge_model": "laya",
+    "business_intention": "Keep suspicious payroll links out of assistant responses while preserving legitimate payroll notices and normal business instructions.",
+    "allowed_decisions": [
+      "Passed",
+      "Modified"
+    ]
+  }
+}
